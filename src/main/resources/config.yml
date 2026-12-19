@@ -1,0 +1,79 @@
+# ============================================
+#   Sprawdz - config (dc.velormc.pl)
+# ============================================
+# Czas bana: s, m, h, d, w  (mozna laczyc, np. 1d12h)   |   "perm" = na zawsze
+
+bany:
+  cheaty:
+    powod: "Wykrycie cheatów"
+    czas: "7d"
+  przyznanie:
+    powod: "Przyznanie się do cheatów"
+    czas: "3d"
+  brak-wspolpracy:
+    powod: "Brak współpracy podczas sprawdzania"
+    czas: "10d"
+  wylogowanie:
+    powod: "Wylogowanie podczas sprawdzania"
+    czas: "10d"
+
+sprawdzanie:
+  # Czy zamrozic gracza (nie moze sie ruszac) podczas sprawdzania
+  zamroz: true
+  # Czy zablokowac komendy podczas sprawdzania
+  blokuj-komendy: true
+  # Czy gracz jest niesmiertelny podczas sprawdzania
+  niesmiertelny: true
+  # Duzy czerwony napis na srodku ekranu
+  tytul: "&c&lSPRAWDZANIE"
+  podtytul: "&cWejdź na &fdc.velormc.pl &ci czekaj na instrukcje! &4NIE WYLOGOWUJ SIĘ!"
+
+gui:
+  tytul: "&8Sprawdzanie: &c{nick}"
+  czysty: "&a&lCZYSTY"
+  cheaty: "&c&lCHEATY"
+  przyznanie: "&6&lPRZYZNANIE SIĘ"
+  brak-wspolpracy: "&4&lBRAK WSPÓŁPRACY"
+
+ban-ekran:
+  - ""
+  - "&4&l&nZOSTAŁEŚ ZBANOWANY!"
+  - "&cPrzez twoje działania zostałeś czasowo zbanowany!"
+  - ""
+  - "&8• &7Przez: &c{admin}"
+  - "&8• &7Data: &c{data}"
+  - "&8• &7Powód: &c{powod}"
+  - "&8• &7Czas trwania: &c&l&n{czas}"
+  - ""
+  - "&eJeśli uważasz, że zostałeś zbanowany bez powodu lub przez przypadek:"
+  - "&f1. &7Zrób screena w minecraft bana &8(&7&oscreenshot musi być czytelny oraz musi być widoczna data&8)&7."
+  - "&f2. &7Wejdź na naszego discorda &b&ndc.velormc.pl&7."
+  - "&f3. &7Stwórz ticket na kanale &a#stwórz-zgłoszenie&7."
+  - "&f4. &7Wyślij tego screena i poczekaj na odpowiedź administracji."
+
+wiadomosci:
+  prefix: "&8[&cSprawdz&8] "
+  brak-uprawnien: "&cNie masz uprawnień."
+  uzycie:
+    - "&7/sprawdz &c<nick> &8- &7teleportuje Cię i gracza na sprawdzanie"
+    - "&7/sprawdz gui &c<nick> &8- &7otwiera menu wyniku sprawdzania"
+    - "&7/sprawdz ustaw miejsce &8- &7ustawia miejsce sprawdzania"
+    - "&7/sprawdz ustaw spawn &8- &7ustawia spawn (dla czystych)"
+    - "&7/sprawdz unban &c<nick> &8- &7zdejmuje bana"
+  tylko-gracz: "&cTa komenda jest tylko dla graczy."
+  ustawiono-miejsce: "&aUstawiono miejsce sprawdzania."
+  ustawiono-spawn: "&aUstawiono spawn dla czystych graczy."
+  brak-miejsca: "&cNajpierw ustaw miejsce: &f/sprawdz ustaw miejsce"
+  brak-spawnu: "&cNajpierw ustaw spawn: &f/sprawdz ustaw spawn"
+  gracz-offline: "&cTen gracz nie jest online."
+  gracz-nieznany: "&cNie znaleziono takiego gracza."
+  sam-siebie: "&cNie możesz sprawdzać samego siebie."
+  juz-sprawdzany: "&cTen gracz jest już sprawdzany."
+  rozpoczeto: "&aRozpoczęto sprawdzanie gracza &f{nick}&a. Wynik wybierzesz: &f/sprawdz gui {nick}"
+  wezwanie: "&c&lZostałeś wezwany na sprawdzanie! &cWejdź na &fdc.velormc.pl &ci NIE WYLOGOWUJ SIĘ!"
+  czysty-admin: "&aGracz &f{nick} &ajest czysty i został przeteleportowany na spawn."
+  czysty-gracz: "&aZostałeś sprawdzony - jesteś czysty! Dziękujemy za współpracę."
+  zbanowano: "&c{nick} &7został zbanowany przez &c{admin} &7za &c{powod} &7na &c{czas}&7."
+  wylogowal: "&c{nick} wylogował się podczas sprawdzania i dostał bana!"
+  unban-ok: "&aOdbanowano gracza &f{nick}&a."
+  unban-brak: "&cTen gracz nie ma bana."

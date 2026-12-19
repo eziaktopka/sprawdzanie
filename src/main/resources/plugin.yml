@@ -1,0 +1,14 @@
+name: Sprawdz
+version: 1.0.0
+main: pl.velormc.sprawdz.SprawdzPlugin
+api-version: '1.21'
+author: VelorMC
+description: System sprawdzania graczy z GUI i banami
+commands:
+  sprawdz:
+    description: Sprawdzanie graczy
+    usage: /sprawdz <nick | gui <nick> | ustaw <miejsce|spawn> | unban <nick>>
+permissions:
+  sprawdz.use:
+    description: Dostep do /sprawdz
+    default: op
